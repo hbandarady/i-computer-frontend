@@ -23,7 +23,7 @@ function App() {
                   <div className="w-[100px] h-[100px] bg-pink-600 fixed left-[550px] top-[550px]">
 
                   </div>
-                  <div className="w-[100px] h-[100px] absolute right-[100px] bottom-[100px] bg-red-600 ">
+                  <div className="w-[100px] h-[100px] absolute right-[100px] bottom-[110px] bg-red-600 ">
 
                   </div>
 
