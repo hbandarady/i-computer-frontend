@@ -2,21 +2,35 @@
 
 import "./App.css";
 
-import ProductCard from "./components/productCard";
 
 function App() {
 
   return (
-    <>
-      
-      <ProductCard name="Laptop" price="150000.00" image="https://picsum.photos/id/0/367/267" />
 
-      <ProductCard name="Phone" price="80000.00" image="https://picsum.photos/id/3/367/267" />
+                      //manual agayan deema sadha [] warahan thula demiya uthuya
+     // <div className="w-[225px] h-24 border bg-[#F54927]">
 
-      <ProductCard name="Watch" price="4000.00" image="https://picsum.photos/id/4/367/267" />
-     
-    </>
-  )
+     // </div>
+
+     <div className="border w-[600px] h-[600px] bg-gray-400 relative">
+          <div className="w-[500px] h-[500px] bg-yellow-100 flex flex-col items-center justify-center">
+                <div className="w-[100px] h-[100px] bg-blue-600">
+
+                  </div>
+                  <div className="w-[100px] h-[100px] bg-green-600">
+
+                  </div>
+                  <div className="w-[100px] h-[100px] bg-pink-600 fixed left-[550px] top-[550px]">
+
+                  </div>
+                  <div className="w-[100px] h-[100px] absolute right-[100px] bottom-[100px] bg-red-600 ">
+
+                  </div>
+
+          </div>
+     </div>
+
+  );
 }
 
 export default App;
